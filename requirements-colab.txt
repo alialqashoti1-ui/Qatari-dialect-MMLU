@@ -1,0 +1,12 @@
+# Re-running the models (Google Colab, T4 GPU). The notebook's first cell installs these on top of Colab's
+# preinstalled torch. The models were run in December 2026 with the versions Colab installed at the time;
+# protobuf 7.37.0 is the one version visible in the saved run output.
+transformers
+accelerate
+bitsandbytes
+openai
+huggingface_hub
+sentencepiece
+protobuf==7.37.0
+statsmodels
+sacrebleu

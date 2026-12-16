@@ -1,0 +1,121 @@
+﻿model,item,version,reply,shown,script right? (y/n)
+GPT-4o-mini,90,ENG,C,C,y
+ALLaM-7B,68,QAT,"الإجابة الصحيحة هي B. 
+ال",B,y
+Qwen2.5-7B,26,ENG,B,B,y
+ALLaM-7B,121,UAE,الإجابة الصحيحة هي: A. أعراض اكت,A,y
+GPT-4o-mini,96,MSA,A,A,y
+Gemma-2-9B,104,KSA,"B 
+",B,y
+GPT-4o-mini,66,UAE,A,A,y
+ALLaM-7B,122,QAT,الإجابة: C ,C,y
+GPT-4o-mini,26,UAE,B,B,y
+Qwen2.5-7B,82,MSA,B,B,y
+Gemma-2-9B,102,KSA,"D 
+",D,y
+Qwen2.5-7B,39,ENG,A,A,y
+Fanar-1-9B,123,KSA,C) الملح والأطعمة المح,C,y
+ALLaM-7B,112,UAE,الإجابة الصحيحة هي: C. ,C,y
+ALLaM-7B,41,MSA,الإجابة الصحيحة هي B. ,B,y
+Gemma-2-9B,123,ENG,"C 
+",C,y
+Fanar-1-9B,67,KSA,B) الوظيفية,B,y
+GPT-4o-mini,42,MSA,C,C,y
+GPT-4o-mini,114,ENG,A,A,y
+Gemma-2-9B,69,KSA,"A 
+",A,y
+Qwen2.5-7B,83,ENG,D,D,y
+Qwen2.5-7B,104,ENG,C,C,y
+Qwen2.5-7B,95,KSA,C,C,y
+Gemma-2-9B,63,UAE,"C 
+",C,y
+GPT-4o-mini,7,MSA,B,B,y
+Fanar-1-9B,44,UAE,C) قيمة,C,y
+Fanar-1-9B,59,MSA,A) الكتابة الإعلامية,A,y
+Gemma-2-9B,58,MSA,"C 
+",C,y
+ALLaM-7B,38,KSA,A) تعارض القنوات. ,A,y
+Fanar-1-9B,121,MSA,"C) تشويه صورة الجسم
+
+",C,y
+Fanar-1-9B,4,KSA,D) 42 يساوي,D,y
+Fanar-1-9B,35,ENG,C) a shift towards a service economy,C,y
+Qwen2.5-7B,96,KSA,B,B,y
+Gemma-2-9B,79,KSA,"B 
+",B,y
+GPT-4o-mini,57,KSA,B,B,y
+Qwen2.5-7B,30,KSA,B,B,y
+Fanar-1-9B,36,UAE,B) التوسع الحضري,B,y
+Qwen2.5-7B,16,MSA,B,B,y
+GPT-4o-mini,123,KSA,C,C,y
+Gemma-2-9B,63,QAT,"C 
+",C,y
+Qwen2.5-7B,31,MSA,C,C,y
+GPT-4o-mini,46,ENG,B,B,y
+Qwen2.5-7B,81,KSA,B,B,y
+GPT-4o-mini,102,KSA,A,A,y
+Gemma-2-9B,27,QAT,"A 
+",A,y
+GPT-4o-mini,51,ENG,A,A,y
+Gemma-2-9B,42,MSA,"C 
+",C,y
+Fanar-1-9B,27,QAT,B) قِلّة عدد النساء اللي,B,y
+GPT-4o-mini,66,ENG,A,A,y
+GPT-4o-mini,119,ENG,A,A,y
+Fanar-1-9B,21,KSA,B) عزل وقياس تأثير,B,y
+Fanar-1-9B,83,QAT,C) القدرة على التعامل بشكل,C,y
+GPT-4o-mini,36,MSA,A,A,y
+Qwen2.5-7B,45,UAE,A,A,y
+ALLaM-7B,112,KSA,الإجابة الصحيحة هي: C. ,C,y
+Qwen2.5-7B,94,QAT,B,B,y
+Gemma-2-9B,24,ENG,C,C,y
+Gemma-2-9B,53,UAE,"D 
+",D,y
+GPT-4o-mini,11,MSA,A,A,y
+ALLaM-7B,104,MSA,A) 0.31 ,A,y
+Fanar-1-9B,62,QAT,B) ردة فعل,B,y
+Gemma-2-9B,77,UAE,"D 
+",D,y
+Gemma-2-9B,110,QAT,"C 
+",C,y
+Fanar-1-9B,39,KSA,A) محلات التخفيضات,A,y
+Fanar-1-9B,39,QAT,A) محلات التخفيضات,A,y
+ALLaM-7B,30,MSA,الإجابة الصحيحة هي: B. ,B,y
+Qwen2.5-7B,84,KSA,C,C,y
+ALLaM-7B,122,ENG,C ,C,y
+Qwen2.5-7B,27,UAE,A,A,y
+Fanar-1-9B,9,QAT,B) نقص 20 من ,B,y
+Qwen2.5-7B,101,QAT,D,D,y
+ALLaM-7B,64,ENG,D ,D,y
+Gemma-2-9B,33,MSA,"D 
+",D,y
+ALLaM-7B,40,QAT,الإجابة الصحيحة هي A. المؤسسات القائمة على,A,y
+GPT-4o-mini,90,MSA,C,C,y
+GPT-4o-mini,81,MSA,D,D,y
+Qwen2.5-7B,4,UAE,D,D,y
+GPT-4o-mini,76,QAT,D,D,y
+GPT-4o-mini,58,KSA,C,C,y
+GPT-4o-mini,97,ENG,C,C,y
+Fanar-1-9B,98,ENG,"A) India, Congo",A,y
+Gemma-2-9B,97,MSA,"C 
+",C,y
+Fanar-1-9B,89,KSA,B) الجدول الزمني الفا,B,y
+Qwen2.5-7B,77,MSA,D,D,y
+GPT-4o-mini,16,KSA,C,C,y
+Qwen2.5-7B,91,UAE,B,B,y
+GPT-4o-mini,93,MSA,C,C,y
+ALLaM-7B,26,MSA,الإجابة الصحيحة هي B. ,B,y
+Qwen2.5-7B,125,ENG,D,D,y
+Fanar-1-9B,49,ENG,C) Cognitive.,C,y
+Gemma-2-9B,93,QAT,"C 
+",C,y
+Qwen2.5-7B,82,ENG,B,B,y
+Gemma-2-9B,109,ENG,"C 
+",C,y
+Qwen2.5-7B,97,UAE,B,B,y
+Fanar-1-9B,28,QAT,D,D,y
+GPT-4o-mini,105,ENG,C,C,y
+Fanar-1-9B,70,MSA,B) توطين النشرات الإ,B,y
+Qwen2.5-7B,56,MSA,B,B,y
+Fanar-1-9B,63,QAT,C) الدعاية الموجهه نحو,C,y
+Qwen2.5-7B,97,KSA,C,C,y
